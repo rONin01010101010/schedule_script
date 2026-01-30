@@ -1,0 +1,25 @@
+{
+  "_comment": "Configuration file for Microsoft Excel Work Schedule Scraper",
+  "_instructions": "Copy this file to config.json and fill in your credentials",
+
+  "auth_type": "device_code",
+  "_auth_type_options": "device_code (recommended for personal use) or client_credentials",
+
+  "client_id": "YOUR_CLIENT_ID_HERE",
+  "_client_id_instructions": "Get this from Azure Portal > App Registrations",
+
+  "client_secret": "YOUR_CLIENT_SECRET_HERE",
+  "_client_secret_note": "Only needed if auth_type is client_credentials",
+
+  "tenant_id": "common",
+  "_tenant_id_note": "Use 'common' for personal Microsoft accounts, or your org tenant ID for work/school accounts",
+
+  "excel_filename": "schedule.xlsx",
+  "_excel_filename_instructions": "Name of your Excel file in OneDrive containing work schedule",
+
+  "worksheet_name": "Sheet1",
+  "_worksheet_name_instructions": "Name of the worksheet/tab containing your schedule",
+
+  "cell_range": "A1:H50",
+  "_cell_range_instructions": "Range of cells to fetch (adjust based on your schedule size)"
+}

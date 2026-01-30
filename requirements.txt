@@ -1,0 +1,11 @@
+# Python dependencies for Microsoft Excel Work Schedule Scraper
+
+# Microsoft Authentication Library for Python
+msal>=1.24.0
+
+# HTTP library for API requests
+requests>=2.31.0
+
+# Optional: For enhanced Excel parsing (if needed later)
+# openpyxl>=3.1.0
+# pandas>=2.0.0
